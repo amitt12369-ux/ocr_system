@@ -4,6 +4,8 @@ import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 import Dashboard from "./pages/Dashboard";
 import RequireAuth from "./components/RequireAuth";
+// At the top of main.jsx with other imports
+import OcrPage from './pages/OcrPage';
 
 // UI sections
 import Navbar from "./components/Navbar";
@@ -45,6 +47,7 @@ export default function App() {
               </RequireAuth>
             }
           />
+          <Route path='/ocr' element={<OcrPage />} />
 
           {/* Catch-all: redirect to Home */}
           <Route path="*" element={<Home />} />
